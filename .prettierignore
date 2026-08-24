@@ -4,4 +4,5 @@ node_modules
 .agents
 .planning
 AGENTS.md
+.agent-instructions/
 package.json
